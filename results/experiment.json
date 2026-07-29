@@ -1,0 +1,57 @@
+{
+  "pretrain_acc": 1.0,
+  "experiments": {
+    "shared-vocab-xor": [
+      {
+        "regime": "full",
+        "trainable_params": 289538,
+        "adam_state_bytes": 4632608,
+        "s_per_epoch": 0.1047,
+        "zero_shot_acc": 0.241,
+        "test_acc": 1.0
+      },
+      {
+        "regime": "lora-r8",
+        "trainable_params": 3586,
+        "adam_state_bytes": 57376,
+        "s_per_epoch": 0.0136,
+        "zero_shot_acc": 0.241,
+        "test_acc": 1.0
+      },
+      {
+        "regime": "head-only",
+        "trainable_params": 514,
+        "adam_state_bytes": 8224,
+        "s_per_epoch": 0.0076,
+        "zero_shot_acc": 0.241,
+        "test_acc": 0.689
+      }
+    ],
+    "disjoint-vocab": [
+      {
+        "regime": "full",
+        "trainable_params": 290052,
+        "adam_state_bytes": 4640832,
+        "s_per_epoch": 0.1632,
+        "zero_shot_acc": 0.205,
+        "test_acc": 1.0
+      },
+      {
+        "regime": "lora-r8",
+        "trainable_params": 4100,
+        "adam_state_bytes": 65600,
+        "s_per_epoch": 0.0226,
+        "zero_shot_acc": 0.205,
+        "test_acc": 0.663
+      },
+      {
+        "regime": "head-only",
+        "trainable_params": 1028,
+        "adam_state_bytes": 16448,
+        "s_per_epoch": 0.0142,
+        "zero_shot_acc": 0.205,
+        "test_acc": 0.188
+      }
+    ]
+  }
+}
