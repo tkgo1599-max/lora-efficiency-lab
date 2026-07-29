@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-07-29T16:16:46-0400",
+  "python": "3.10.12",
+  "machine": "x86_64",
+  "conditions": "shared-vocab xor task, 400 train examples, 15 epochs, adam 1e-3",
+  "rows": [
+    {
+      "regime": "full",
+      "trainable_params": 289538,
+      "adam_state_bytes": 4632608,
+      "s_per_epoch": 0.1109,
+      "zero_shot_acc": 0.261,
+      "test_acc": 1.0
+    },
+    {
+      "regime": "lora-r1",
+      "trainable_params": 898,
+      "adam_state_bytes": 14368,
+      "s_per_epoch": 0.0134,
+      "zero_shot_acc": 0.261,
+      "test_acc": 0.967
+    },
+    {
+      "regime": "lora-r2",
+      "trainable_params": 1282,
+      "adam_state_bytes": 20512,
+      "s_per_epoch": 0.0091,
+      "zero_shot_acc": 0.261,
+      "test_acc": 0.997
+    },
+    {
+      "regime": "lora-r4",
+      "trainable_params": 2050,
+      "adam_state_bytes": 32800,
+      "s_per_epoch": 0.0142,
+      "zero_shot_acc": 0.261,
+      "test_acc": 1.0
+    },
+    {
+      "regime": "lora-r8",
+      "trainable_params": 3586,
+      "adam_state_bytes": 57376,
+      "s_per_epoch": 0.0118,
+      "zero_shot_acc": 0.261,
+      "test_acc": 1.0
+    },
+    {
+      "regime": "lora-r16",
+      "trainable_params": 6658,
+      "adam_state_bytes": 106528,
+      "s_per_epoch": 0.0137,
+      "zero_shot_acc": 0.261,
+      "test_acc": 1.0
+    },
+    {
+      "regime": "head-only",
+      "trainable_params": 514,
+      "adam_state_bytes": 8224,
+      "s_per_epoch": 0.0065,
+      "zero_shot_acc": 0.261,
+      "test_acc": 0.72
+    }
+  ]
+}
